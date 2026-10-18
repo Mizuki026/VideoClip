@@ -8,8 +8,9 @@ from sqlalchemy.orm import Session, sessionmaker
 
 from videoclip.settings import Settings
 
-
+# 实际建立数据库连接
 # 连接池在这里统一设置预检、等待上限和语句超时，避免请求线程无限等待数据库。
+# create_database_engine() 根据测试配置连接 PostgreSQL
 def create_database_engine(settings: Settings) -> Engine:
     return create_engine(
         settings.database_url(),
@@ -20,7 +21,7 @@ def create_database_engine(settings: Settings) -> Engine:
         connect_args={"options": "-c lock_timeout=5000 -c statement_timeout=30000"},
     )
 
-
+# create_session_factory() 创建 SQLAlchemy 会话工厂
 # 会话工厂关闭自动刷新并保留提交后的对象值，事务边界由调用方明确控制。
 def create_session_factory(engine: Engine) -> sessionmaker[Session]:
     return sessionmaker(bind=engine, autoflush=False, expire_on_commit=False)
