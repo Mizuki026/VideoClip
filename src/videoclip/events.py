@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 # 本模块在分析任务所属事务内追加事件时间线，持久化实体引用和状态变化而不保存正文内容。
-
 import re
 import uuid
 

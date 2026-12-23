@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 # 本模块固定摘要请求与响应契约，并从已保存的转写片段中重建可验证的引文和播放时间。
-
 import hashlib
 import json
 import math

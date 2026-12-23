@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 # 本模块负责把数据库中的排队任务转换为消息代理投递，并持久记录补投预算与不确定回执。
-
 import logging
 import uuid
 from collections.abc import Callable

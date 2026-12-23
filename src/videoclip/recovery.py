@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 # 本模块在服务启动时修复未完成的上传交接和清理任务，依据数据库中的持久状态决定继续接管还是安全回收。
-
 import hashlib
 import logging
 import uuid

@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 # 本模块管理可续传上传会话，依据已确认偏移、分片摘要和文件租约协调重放、校验与正式接管。
-
 import asyncio
 import errno
 import hashlib
