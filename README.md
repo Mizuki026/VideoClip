@@ -49,5 +49,3 @@ npm run dev
 ```powershell
 .\scripts\stage2\stop-stage2.ps1
 ```
-
-更多操作见[本地演示指南](.scratch/final-stage-7/demo-guide.md)。

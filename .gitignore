@@ -15,3 +15,22 @@ __pycache__/
 /frontend/playwright-report/
 /AGENTS.md
 /docs/agents/
+
+# 内部审阅、方案、验收记录和交接资料
+/.scratch/
+/docs/product/
+/docs/technical/
+/AGENT_BRIEF.md
+
+# 私密配置、凭据和本机运行产物
+*.env
+!*.example.env
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.sqlite
+*.sqlite3
+*.db
